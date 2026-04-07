@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Member</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+    <div class="bg-white p-8 rounded-lg shadow-xl w-96">
+        <h1 class="text-xl font-bold mb-4">Add Team Member</h1>
+        
+        <form action="/add-member" method="POST" enctype="multipart/form-data" class="space-y-4">
+            
+            <div>
+                <label class="block text-sm font-bold">1. Select Photo from Desktop</label>
+                <input type="file" name="imageFile" accept="image/*" class="mt-1 block w-full text-sm border rounded" required>
+            </div>
+
+            <div>
+                <label class="block text-sm font-bold">2. Full Name</label>
+                <input type="text" name="name" class="w-full border p-2 rounded" required>
+            </div>
+
+            <div>
+                <label class="block text-sm font-bold">3. Role</label>
+                <input type="text" name="role" placeholder="e.g. Designer" class="w-full border p-2 rounded" required>
+            </div>
+
+            <div>
+                <label class="block text-sm font-bold">4. Bio</label>
+                <textarea name="bio" class="w-full border p-2 rounded" required></textarea>
+            </div>
+
+            <button type="submit" class="w-full bg-green-600 text-white font-bold py-2 rounded hover:bg-green-700">
+                Save to Database
+            </button>
+        </form>
+    </div>
+
+</body>
+</html>

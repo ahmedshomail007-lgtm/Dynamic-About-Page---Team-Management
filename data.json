@@ -1,0 +1,37 @@
+{
+  "company": {
+    "name": "Ahmed Tech CO.",
+    "mission": "To build supportive and provide tech related service for our customers.",
+    "description": "We are a team of experts."
+  },
+  "team": [
+    {
+      "id": 1775574176344,
+      "name": "Ahmed shomail",
+      "role": "Web Developer",
+      "bio": "5 years of web development experience",
+      "image": "/uploads/1775574176326.jpg"
+    },
+    {
+      "id": 1775574256591,
+      "name": "Aun Ali ",
+      "role": "Technical Proficiency Expert",
+      "bio": "Aun is from Lahore with 2 years of experience in Technical Proficiency in NUST University Islamabad ",
+      "image": "/uploads/1775574256587.jpeg"
+    },
+    {
+      "id": 1775574354892,
+      "name": "Muhammad Basit",
+      "role": "Marketing Manager",
+      "bio": "Basit is from Quetta with 6 years of solid Marketing experience.\r\nLast worked with UNICEF.\r\n",
+      "image": "/uploads/1775574354889.jfif"
+    },
+    {
+      "id": 1775575108939,
+      "name": "Mr. Jason",
+      "role": "Mobile App Developer",
+      "bio": "7 years+ expertise in mobile app development.",
+      "image": "/uploads/1775575108932.jpg"
+    }
+  ]
+}
